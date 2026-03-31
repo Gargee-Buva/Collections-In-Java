@@ -1,0 +1,10 @@
+Student s1 = new Student("Bob", 18);        // length = 3
+Student s2 = new Student("Charlie", 20);    // length = 7
+
+Integer.compare(s1.name.length(), s2.name.length());
+// → Integer.compare(3, 7) =  (negative)
+
+👉 So, "Bob" will come before "Charlie"
+
+
+
